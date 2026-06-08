@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
+    <meta name="robots" content="noindex, nofollow">
+    <title>My Visual Portfolio </title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hi+Melody&family=Playwrite+AU+VIC+Guides&display=swap" rel="stylesheet">
+    
+    <style>
+        /* 전체 배경 그라데이션 및 폰트 설정 */
+        body {
+
+            font-family: "Playwrite AU VIC Guides", cursive;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fffef7 0%, #fafafa 100%); 
+            margin: 0;
+
+    
+   
+            background-image: url('image border 2.jpg');
+    
+    /* 2. 화면 전체를 꽉 채우되 비율 유지 */
+            background-size: cover;
+    
+    /* 3. 배경 이미지 위치 중앙 고정 */
+            background-position: center;
+    
+    /* 4. 스크롤해도 배경은 움직이지 않게 */
+            background-attachment: fixed;
+    
+    /* 배경이 반복되지 않도록 */
+            background-repeat: no-repeat;
+    
+    
+        }
+
+        /* 제목 스타일 */
+        h1 {
+            text-align: center;
+            font-size: 50px;
+            color: #555;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        /* 그리드 레이아웃 */
+        .gallery { 
+
+        
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 30px; 
+            padding: 20px; 
+            max-width: 900px; 
+            margin: 0 auto; 
+        }
+
+       
+        
+        /* 카드 디자인: 600x400 비율(3:2) 유지 */
+        .card { 
+            background-color: #f7f6f0; 
+            aspect-ratio: 600 / 400; 
+            border-radius: 0px; 
+            border: none;
+            overflow: hidden; 
+            transition: transform 0.3s;
+        }
+
+        /* 마우스 올렸을 때 효과 */
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        /* iframe 설정 */
+        .card iframe { 
+            width: 100%; 
+            height: 100%; 
+            border: none; 
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Visual Portfolio</h1>
+
+    <div class="gallery">
+        <div class="card"><iframe src="work1.html"></iframe></div>
+        <div class="card"><iframe src="work2.html"></iframe></div>
+        <div class="card"><iframe src="work3.html"></iframe></div>
+        <div class="card"><iframe src="work4.html"></iframe></div>
+    </div>
+    
+    <div style="position: absolute; bottom: 60px; right: 50px; font-size: 14px; color: #444; background: rgba(255, 255, 255, 0.7); padding: 10px; border-radius: 10px; font-family: sans-serif; z-index: 1000;">
+    그림을 마우스로 클릭하세요! 눈이 깜빡거려요! <br>
+    키보드 ‘.’ 을 눌러보세요! 눈 주변에 반짝이가 생길거에요!
+    </div>
+</body>
+</html>
